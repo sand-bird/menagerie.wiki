@@ -2,7 +2,7 @@ Many things in *Menagerie* only happen or become available under certain circums
 
 These **conditions** are a property of the entity they affect, so they're defined in the entity's data file using a special **condition syntax** specific to *Menagerie*. As a simple example, here's a condition requiring that the player have at least five thousand aster, the game's currency:
 
-```
+``` json
 { ">=": ["$player.money", 5000] }
 ```
 
